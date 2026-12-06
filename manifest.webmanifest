@@ -1,0 +1,1 @@
+{"name": "HH Fitness", "short_name": "HH Fitness", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#edf3f4", "theme_color": "#143646", "icons": [{"src": "icon.png", "sizes": "1024x1024", "type": "image/png"}]}
