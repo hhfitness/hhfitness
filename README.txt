@@ -1,3 +1,10 @@
+M0049-2026-12-06 — current software
+
+M0049 — direct manual measurements (release candidate)
+Mac or iPhone: HH Fitness > Data & Sync > Manual measurements. Choose Weight (lb/kg), Height (cm/in), Body fat (%), Waist (cm/in), or Blood pressure (systolic/diastolic); enter date/time and Save measurement. Edit or delete manual entries only. No Apple Health export required. On iPhone, entries appear locally and remain pending until Sync with Mac succeeds; Mac Local Sync must be enabled. Mac uses the existing private archive apple-health.json. Manual operations with stable IDs, revision checks and deletion tombstones are retained in that file and included in the standard backup and phone snapshot. Retries do not duplicate accepted operations. Conflicting edits are rejected without silently overwriting; phone pending changes remain available for export/review. Backup before updating or rolling back; older software does not maintain the new revision journal. Use M0049 on both devices. M0048 Apple Health ZIP/XML import remains optional.
+Validation: Python/JS syntax, live synthetic loopback and private HTTPS requests, origin/auth/CORS, multi-metric save, retry, edit/delete, invalid batch atomicity, conflict rejection, imported record preservation, zero-changed-recording delta and acknowledgement; offline Chromium forms and view tests with simulated browser storage/transport. Actual Mac/iPhone Safari PWA, live Garmin/GE scale and real-device archive acceptance are pending.
+
+Historical instructions (prior revisions):
 HH Fitness M0048 — public software only. Replace index.html and sw.js. Terminology & Guide available offline. Keep existing icon, manifest and private snapshots. No data reimport required. Never upload private exports.
 
 Incremental transfer: export sync receipt from phone, AirDrop to Mac, choose receipt in Export incremental update, AirDrop result to phone and Import snapshot. Keep latest full archive as backup.
