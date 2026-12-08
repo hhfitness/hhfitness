@@ -1,3 +1,11 @@
+X0054-2026-12-08 — current software
+
+• Dashboard: Sync Device in Places run starts Polar inbox import, then the existing incremental Garmin sync on Mac. On iPhone the button runs the existing paired Mac sync; it does not start a Garmin API download. Check Data & Sync for detailed results. Polar import is file-based, not direct Bluetooth/cloud sync.
+• Month only: click the running-distance circle to toggle full-month vs target through today (today included); previous completed months use their full target. Other periods unchanged. Preference saved.
+• Polar H10: use ECG Logger for Polar H10 (App Store id1595905348). Connect H10 in ECG Logger, not Garmin, for independent recordings. Record, stop, save the original CSV in Files. Mac Data & Sync > Polar H10 > Import ECG Logger CSV, or save into the displayed Mac inbox folder. On iPhone, enable Local Sync on Mac, then Data & Sync > Polar H10 > Import ECG Logger CSV; the selected file is sent privately to the Mac, then the phone snapshot is refreshed. Keep original files until confirmed. Recording may require an in-app purchase. Max CSV size 40 MB each. Long sessions may have multiple parts.
+• Mac retains original ECG CSV and timestamped pulse/RR records, with SHA-256 exact-file duplicate detection and backup inclusion. No synthetic workout or merged Garmin HR. Phone snapshot includes recording inventory and recent (up to 30 days, max 500,000 HR/RR samples) data, not original ECG. In Garmin > Analysis > Heart Rate Analysis, use Polar / Garmin comparison to select an overlapping activity and plot the first 15 min; manually adjust time shift only if needed. Save original ECG CSV from Mac. Not a diagnostic ECG application. Review import status and sample coverage. Actual H10 and iPhone deployment not yet tested.
+• Oura and guest workspace deferred. No changes to Garmin endpoints, existing pairing, launcher, archive indexes, or Apple Health import. Both devices should run X0054. Keep X0053 for rollback.
+
 X0053-2026-12-07 — current software
 
 X0053 — focused heart-rate review enhancements (December 7, 2026)
