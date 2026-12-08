@@ -1,4 +1,29 @@
-X0051-2026-12-06 — current software
+X0053-2026-12-07 — current software
+
+X0053 — focused heart-rate review enhancements (December 7, 2026)
+• Mac HH Fitness > Garmin > Analysis > Heart Rate Analysis. Existing X0052 scans and review marks are retained. New filters and summary shortcuts automatically derive from saved screening records; no archive re-scan required if current criteria are unchanged.
+• Stable workload requires all three recorded speed/cadence/power changes within ±5%; unavailable measurements never count as stable. Priority shortcut combines stable workload and ≥25 bpm drop. Additional filters: severity, adjacent 15-second median drop, early peak matching run maximum, secondary candidates. These are screening rules, not medical findings; treadmill speed/power are estimates.
+• Secondary audit uses a simpler peak/drop rule with the selected threshold/time window; review candidates separately, including recording gaps or first-30-second transients. Does not change the original primary flags or review marks. Reproduced 103 flags, 40 stable workload, 15 priority, 31 early maximum and 22 secondary candidates from the supplied 457-run export (17 secondary candidates with gaps).
+• Select up to 12 runs in Plot column for individual overlays. Find similar unflagged selects up to three clear noncandidate controls in the same environment, not excluded, with early median speed, cadence and power each within 10%. If data are missing or no match, no forced match. This is exploratory, not a clinical comparison.
+• Click activity date > Workout context to save a self-reported HR sensor type and optional notes on Mac. Phone reviews after Sync with Mac. Notes are included in private data packs only if explicitly checked. New data pack schema includes secondary audit details and filters; original screening and context retained. Review index filename/version unchanged; existing notes and marks preserved on rescan and mark changes.
+• Existing Analysis data-pack placement, heart-rate history chart, Garmin sync, Apple Health import, manual measurements and software-only update remain unchanged. Both devices should run X0053. No new certificate, database reimport or launcher required. Back up archive before update. Keep both phone and Mac updated before editing new sensor metadata.
+• Verification: real exported 457-run derived-count check; controlled desktop and mobile browser tests; saved note and sensor, opt-in exports, secondary screening, filters, overlays, workload matching, zoom statistics; local endpoint validation, index persistence, backup and full/incremental transfer; software-only updater and rollback. Live Garmin and physical Mac/iPhone acceptance pending. User and developer guides unchanged.
+
+Previous release notes follow.
+
+X0052-2026-12-07 — previous software
+
+X0052 — historical heart-rate review and extended heart-rate history (December 7, 2026)
+• Mac HH Fitness > Garmin > Analysis > Heart Rate Analysis: select Last year or Last 2 years, then Scan local archive. Local original recordings only; no Garmin downloads. Existing archived FIT/trace data is read without modification. Insufficient/missing recordings are labeled separately from runs with no detected pattern.
+• Default screening: first 6 minutes, drop at least 15 bpm within 90 seconds; 15-second HR medians and minimum coverage checks. Flags are analytical screening, not medical findings. Filters include month, running environment, screening result and permanent review mark. Select a run date to open the existing activity detail. Marks can be changed on Mac and appear on iPhone after Sync with Mac. Re-scans preserve manual review marks. Results are saved in heart-review52.json in the private Mac archive and included in verified backups.
+• Prepare data pack exports the filtered runs, 15-second series, surrounding sleep/recovery and preceding seven-day activity context. Optional raw first 15-minute samples and BP/weight; preview locally, copy or save text. No GPS coordinates, names, source identifiers or credentials. Keep the export private. Missing records are null. Treadmill watch pace is not treated as authoritative.
+• Analysis: existing data-pack options and Prepare/Clear controls above activity table, next to Find. At the bottom of each Analysis mode: Heart rate history, 3/6/12/24/48 hours, 7/30 days, selected end date; drag or buttons to zoom and pan. Average/min/max recalculated using actual visible samples. Mac reads archived wellness records; iPhone receives up to 30 days of archived wellness HR with its normal sync. Missing data not fabricated. Daily wellness HR is distinct from high-resolution workout traces.
+• Mac scan/review edits are authoritative. Phone is a read-only review client with filters, original activity detail, data pack and history chart. Mac and iPhone should both run X0052. No new certificate, account setup, database reset, archive reimport or launcher needed. Update both using your existing workflow, enable Mac Local Sync, then Sync with Mac on the phone.
+• Controlled tests: source/browser screening fixtures, marks/rescan, data pack, zoom statistics, mobile layout, actual local HTTP endpoint authorization, index storage/backup, full and incremental bundle (no changed recordings), original archive and launcher preservation. Live Garmin, macOS/Safari and personal historical coverage remain unverified. X0051 Garmin sync behavior and known Garmin API limitations are unchanged.
+
+Previous release notes follow.
+
+X0051-2026-12-06 — previous software
 
 X0051 — Garmin sparse observation and synchronization maintenance (December 6, 2026)
 • Hydration, running VO2 Max and wellness activity summaries: validate documented array payloads; valid empty or sparse ranges are checked successfully without fabricating measurements. Unrecognized/out-of-range responses remain incomplete and prior records are retained. Existing sparse-stream cache is revalidated once after upgrade.
